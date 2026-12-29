@@ -1,5 +1,6 @@
 import { shopmanager as supabase } from "@/integrations/shopmanager/client";
 import { supabase as cloud } from "@/integrations/supabase/client";
+import { getLeadSource, trackQuoteRequest } from "@/lib/leadTracking";
 
 export interface BrandContext {
   situation?: string;
@@ -190,6 +191,8 @@ export async function submitQuoteRequest(submission: QuoteSubmission) {
         customer_phone: submission.phone,
         customer_company: submission.company,
         ...(artworkUrl && { artworkUrl }),
+        // Its own field, not part of notes: customers can see the notes on their quote page.
+        lead_source: getLeadSource(),
       };
 
       const { data, error } = await supabase.functions.invoke(
@@ -198,6 +201,8 @@ export async function submitQuoteRequest(submission: QuoteSubmission) {
       );
 
       if (error) throw error;
+
+      trackQuoteRequest(submission.serviceType);
 
       // Fire-and-forget email notification — never blocks or fails the quote
       try {
