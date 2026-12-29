@@ -91,7 +91,7 @@ const Footer = () => {
               FOLLOW US
             </h5>
             <div className="mt-3 flex flex-col gap-2">
-              <a href="https://www.instagram.com/hellscanyondesigns/" target="_blank" rel="noopener noreferrer" className="text-sm text-muted-foreground hover:text-primary transition-colors">
+              <a href="https://www.instagram.com/hellscanyon.designs/" target="_blank" rel="noopener noreferrer" className="text-sm text-muted-foreground hover:text-primary transition-colors">
                 Instagram
               </a>
               <a href="https://www.facebook.com/hellscanyondesigns/" target="_blank" rel="noopener noreferrer" className="text-sm text-muted-foreground hover:text-primary transition-colors">
