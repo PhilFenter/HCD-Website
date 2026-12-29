@@ -97,7 +97,7 @@ const Footer = () => {
               <a href="https://www.facebook.com/hellscanyondesigns/" target="_blank" rel="noopener noreferrer" className="text-sm text-muted-foreground hover:text-primary transition-colors">
                 Facebook
               </a>
-              <a href="https://www.tiktok.com/@hellscanyondesigns" target="_blank" rel="noopener noreferrer" className="text-sm text-muted-foreground hover:text-primary transition-colors">
+              <a href="https://www.tiktok.com/@hellscanyon.designs" target="_blank" rel="noopener noreferrer" className="text-sm text-muted-foreground hover:text-primary transition-colors">
                 TikTok
               </a>
               <a href="https://www.youtube.com/@HellsCanyonDesigns" target="_blank" rel="noopener noreferrer" className="text-sm text-muted-foreground hover:text-primary transition-colors">

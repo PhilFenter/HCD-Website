@@ -37,7 +37,7 @@ const localBusinessData = {
   sameAs: [
     "https://www.instagram.com/hellscanyon.designs/",
     "https://www.facebook.com/hellscanyondesigns/",
-    "https://www.tiktok.com/@hellscanyondesigns",
+    "https://www.tiktok.com/@hellscanyon.designs",
     "https://www.youtube.com/@HellsCanyonDesigns",
   ],
   hasOfferCatalog: {
