@@ -136,7 +136,7 @@ const CustomHats = () => {
         <div className="container flex flex-col items-center gap-4 text-center md:flex-row md:justify-center md:gap-12">
           {[
             { value: "4,000+", label: "Hats in Stock" },
-            { value: "100+", label: "Five-Star Reviews" },
+            { value: "1,000+", label: "Five-Star Reviews Across Etsy & Google" },
             { value: "50 States", label: "Shipped Nationwide" },
             { value: "1 Day", label: "Quote Turnaround" },
           ].map((stat) => (

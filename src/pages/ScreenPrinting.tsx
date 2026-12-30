@@ -1,10 +1,18 @@
 import Layout from "@/components/Layout";
 import SEOHead from "@/components/SEOHead";
 import ServiceJsonLd from "@/components/ServiceJsonLd";
+import ServiceFAQ from "@/components/ServiceFAQ";
 import { motion } from "framer-motion";
 import ScreenPrintQuoteBuilder from "@/components/quote/ScreenPrintQuoteBuilder";
 import ScreenPrintingGallery from "@/components/screen-printing/ScreenPrintingGallery";
 import galleryScreenprintPress from "@/assets/gallery-screenprint-press.jpg";
+
+const faqs = [
+  { question: "What is the minimum order for screen printing?", answer: "Our minimum for screen printing is 24 pieces. This keeps per-piece pricing affordable since screen printing requires custom screens for each color." },
+  { question: "How long does a screen printing order take?", answer: "Standard turnaround is 2–3 weeks from art approval. Rush orders (1–2 weeks) are available for an additional fee. Need it faster? Call us and we'll see what we can do." },
+  { question: "Can you help with art and mockups?", answer: "Absolutely. Send us your logo or idea and we'll create a digital mockup for your approval before we print. We also offer full art design services." },
+  { question: "What kind of garments can you screen print on?", answer: "T-shirts, hoodies, tank tops, long sleeves, polos, and more. We source from trusted brands like Bella+Canvas, Gildan, Next Level, and others." },
+];
 
 const ScreenPrinting = () => {
   return (
@@ -128,6 +136,8 @@ const ScreenPrinting = () => {
 
       {/* Gallery */}
       <ScreenPrintingGallery />
+
+      <ServiceFAQ faqs={faqs} className="bg-secondary/30" />
 
       {/* Quote Builder */}
       <section id="quote" className="border-t border-border py-20 md:py-28 scroll-mt-24">

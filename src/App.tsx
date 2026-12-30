@@ -29,6 +29,8 @@ import Event from "./pages/start/Event";
 import SomethingElse from "./pages/start/SomethingElse";
 import Partner from "./pages/Partner";
 import Portfolio from "./pages/Portfolio";
+import LaserEngraving from "./pages/LaserEngraving";
+import WholesalePatches from "./pages/WholesalePatches";
 import ScrollToTop from "./components/ScrollToTop";
 
 const queryClient = new QueryClient();
@@ -47,6 +49,8 @@ const App = () => (
             <Route path="/embroidery" element={<Embroidery />} />
             <Route path="/screen-printing" element={<ScreenPrinting />} />
             <Route path="/dtf-transfers" element={<DTFTransfers />} />
+            <Route path="/laser-engraving" element={<LaserEngraving />} />
+            <Route path="/wholesale-patches" element={<WholesalePatches />} />
             <Route path="/about" element={<About />} />
             <Route path="/quote" element={<Quote />} />
             <Route path="/screen-printing-lewiston-id" element={<ScreenPrintingLewiston />} />

@@ -16,10 +16,13 @@ const ServiceJsonLd = ({ name, description, url }: ServiceJsonLdProps) => {
     provider: {
       "@type": "LocalBusiness",
       name: "Hells Canyon Designs",
+      telephone: "+1-208-748-6242",
       address: {
         "@type": "PostalAddress",
+        streetAddress: "904 D Street",
         addressLocality: "Lewiston",
         addressRegion: "ID",
+        postalCode: "83501",
         addressCountry: "US",
       },
     },

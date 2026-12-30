@@ -11,7 +11,7 @@ const localBusinessData = {
   email: "info@hellscanyondesigns.com",
   address: {
     "@type": "PostalAddress",
-    streetAddress: "904 D St",
+    streetAddress: "904 D Street",
     addressLocality: "Lewiston",
     addressRegion: "ID",
     postalCode: "83501",
@@ -48,6 +48,9 @@ const localBusinessData = {
       { "@type": "Offer", itemOffered: { "@type": "Service", name: "Custom Embroidery" } },
       { "@type": "Offer", itemOffered: { "@type": "Service", name: "Custom Leather Patch Hats" } },
       { "@type": "Offer", itemOffered: { "@type": "Service", name: "DTF Transfers" } },
+      { "@type": "Offer", itemOffered: { "@type": "Service", name: "Laser Engraving" } },
+      { "@type": "Offer", itemOffered: { "@type": "Service", name: "Wholesale Custom Patches" } },
+      { "@type": "Offer", itemOffered: { "@type": "Service", name: "Company Stores" } },
     ],
   },
 };
