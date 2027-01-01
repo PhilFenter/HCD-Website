@@ -1,5 +1,4 @@
 import { shopmanager as supabase } from "@/integrations/shopmanager/client";
-import { supabase as cloud } from "@/integrations/supabase/client";
 import { getLeadSource, trackQuoteRequest } from "@/lib/leadTracking";
 
 export interface BrandContext {
@@ -204,25 +203,7 @@ export async function submitQuoteRequest(submission: QuoteSubmission) {
 
       trackQuoteRequest(submission.serviceType);
 
-      // Fire-and-forget email notification — never blocks or fails the quote
-      try {
-        const quoteNumber = (data as { quote_number?: string } | null)?.quote_number;
-        void cloud.functions
-          .invoke("notify-quote", {
-            body: {
-              name: submission.name,
-              email: submission.email,
-              phone: submission.phone,
-              company: submission.company,
-              serviceType: submission.serviceType,
-              quoteNumber,
-            },
-          })
-          .catch((notifyErr) => console.error("Quote notification failed:", notifyErr));
-      } catch (notifyErr) {
-        console.error("Quote notification failed:", notifyErr);
-      }
-
+      // ShopManagerPro emails the shop about the new quote; the website doesn't send its own.
       return data;
     } finally {
       _inflight = null;
